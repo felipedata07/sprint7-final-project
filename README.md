@@ -27,17 +27,11 @@ Análisis exploratorio, limpieza y segmentación de clientes de ConnectaTel, una
 - **Segmentos por edad**: Adulto ≈50%, Adulto Mayor ≈31%, Joven ≈19%. 
 - **Outliers**: se mantienen. Son poco frecuentes (menos del 3%) y parecen valores reales de alto consumo.
 
-## Cómo ejecutar el notebook
+## 📘 Cómo reproducir el análisis
 
-**Opción 1: Google Colab (recomendada)**
-1. Haz clic en el badge de arriba.
-2. Sube los CSV al entorno o ajusta las rutas en la celda de carga.
-3. Ejecuta **Entorno de ejecución → Ejecutar todas**.
-
-**Opción 2: local**
-1. Clona el repositorio: `git clone https://github.com/felipedata07/analysis_everpeak.git`
-2. Instala las dependencias: `pip install pandas numpy seaborn matplotlib jupyter`
-3. Abre el notebook con `jupyter notebook` y ejecuta todas las celdas en orden.
+1. Abre `S7 Version-Estudiante-Project-ConnectaTel.ipynb`
+2. Ejecuta las celdas en orden
+3. El notebook carga automáticamente el dataset desde `/data/` o desde un enlace público (según corresponda)
 
 ## Requisitos
 
