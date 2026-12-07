@@ -2,7 +2,7 @@
 
 Análisis exploratorio, limpieza y segmentación de clientes de ConnectaTel, una empresa de telecomunicaciones que ofrece planes Básico y Premium. El objetivo es construir un perfil estadístico de los clientes, detectar comportamientos atípicos, crear segmentos y sugerir mejoras en la oferta de planes.
 
-[![Open In Colab](
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/felipedata07/TU_REPO/blob/main/S7%20Version-Estudiante-Project-ConnectaTel.ipynb)
 
 ## Datasets
 
